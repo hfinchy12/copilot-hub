@@ -1,0 +1,13 @@
+# Feature tracking and local notes (keep only folder scaffolding)
+features/*
+!features/archived/
+features/archived/*
+!features/archived/.gitkeep
+
+# Local docs, scripts, and Playwright artifacts
+docs/*
+tools/*
+.playwright-mcp/
+
+# OS and editor noise
+.DS_Store
